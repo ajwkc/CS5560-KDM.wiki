@@ -9,6 +9,8 @@ To create a new repository on GitHub, we need to log into our GitHub account and
 
 ![The repo is alive](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_1.png)
 
-It's time to get this remote repository onto our machine. Entering our terminal, we need to navigate to the local destination where we'd like our repo to live. I am simply going to clone this repo into my machine's `home` folder.
+It's time to get this remote repository onto our machine. Entering our terminal, we need to navigate to the local directory where we'd like our repo to live. I am simply going to clone this repo into my machine's `home` folder.
 
 ![Stand back, cloning in action](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_2.png)
+
+Here I enter the command `git clone <repo url>`, and the repo is downloaded onto my machine. Not only that, but the local repo points to its remote repo, which will allow me to `push` to GitHub any changes I make locally.

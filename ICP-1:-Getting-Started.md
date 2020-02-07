@@ -33,3 +33,5 @@ With our project created, we need to prepare all of the edited files for upload.
 * `git push origin master` sends the files and updates the remote repo
 
 ![Easy as that](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_6.png)
+
+We have successfully pushed our edited repo to GitHub. Great job.

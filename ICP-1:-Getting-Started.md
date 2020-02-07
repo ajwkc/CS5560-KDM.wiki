@@ -18,3 +18,18 @@ Here I enter the command `git clone <repo url>`, and the repo is downloaded onto
 Now I'm going to use an IDE to make a test project. In this example, I'm using IntelliJ IDEA to create a barebones Scala project.
 
 ![All great stories begin on the first page](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_3.png)
+
+After selecting "Create New Project", I'll want to start a new Scala project with "sbt" selected. If Scala is not available as a project type, you'll need to create a blank project, then navigate `File > Settings > Plugins` and download the Scala plugin.
+
+![Presets, plugins, pure fun](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_4.png)
+
+I'm creating my first project, called "ICP-1", inside of the repo I just cloned.
+
+![Destination: imagination](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_5.png)
+
+With our project created, we need to prepare all of the edited files for upload. Navigate to the repo we've cloned onto our machine. Since we used `git clone`, a `.git` directory already exists, so there's no need to use `git init`. Instead, we'll use the following commands:
+* `git add .` adds all edited directories, sub-directories and their files to the branch
+* `git commit` commits those files to the branch, preparing for upload
+* `git push origin master` sends the files and updates the remote repo
+
+![Easy as that](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_6.png)

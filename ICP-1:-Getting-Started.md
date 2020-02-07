@@ -14,3 +14,7 @@ It's time to get this remote repository onto our machine. Entering our terminal,
 ![Stand back, cloning in action](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_2.png)
 
 Here I enter the command `git clone <repo url>`, and the repo is downloaded onto my machine. Not only that, but the local repo points to its remote repo, which will allow me to `push` to GitHub any changes I make locally.
+
+Now I'm going to use an IDE to make a test project. In this example, I'm using IntelliJ IDEA to create a barebones Scala project.
+
+![All great stories begin on the first page](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP1_3.png)

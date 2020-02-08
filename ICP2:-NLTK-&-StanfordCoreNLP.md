@@ -6,4 +6,6 @@ First we'll create a new project in PyCharm, the Python IDE I'll be using for th
 
 To enter the virtual environment, I have to activate it manually with the command `source ../venv/bin/activate`. Now any packages I install using `pip` will exist only in this isolated environment. Using `pip` I'll install both `nltk` and `stanfordcorenlp`.
 
+With NLTK installed, I want to download all of the data I'll need. Entering the Python shell, I'll `import nltk` and access the downloader with `nltk.download()`. From there I can set the data directory to my repository for this class, and then download all of the sample texts and modules I'll need.
+
 A few more steps are necessary before we start using StanfordCoreNLP. We'll have to download the API from [here](http://stanfordnlp.github.io/CoreNLP/api.html). This API will help us implement all the text processing we're about to do. I downloaded and extracted it into my ICP-2 project folder, as well as the JAR specifically for the English language.

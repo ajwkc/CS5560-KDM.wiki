@@ -1,0 +1,5 @@
+Hello, my name is Andrew, and welcome to my wiki for CS5560 - Knowledge Discovery & Management. In this wiki we will learn all about natural language processing, and practice using some helpful tools along the way.
+
+## Contents
+### [ICP-1: Getting Started](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-1:-Getting-Started)
+### [ICP-2: NLTK & StanfordCoreNLP](https://github.com/ajwkc/CS5560-KDM/wiki/ICP2:-NLTK-&-StanfordCoreNLP)

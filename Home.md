@@ -1,3 +1,4 @@
+# Knowledge Discovery & Management - CS5560
 Hello, my name is Andrew, and welcome to my wiki for CS5560 - Knowledge Discovery & Management. In this wiki we will learn all about natural language processing, and practice using some helpful tools along the way.
 
 ## Contents

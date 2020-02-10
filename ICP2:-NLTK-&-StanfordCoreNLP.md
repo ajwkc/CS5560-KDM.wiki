@@ -26,7 +26,10 @@ Here is my code's output using the NLTK, spaCy & neuralcoref modules.
 
 A few more steps are necessary before we start using StanfordCoreNLP. We'll use `pip install stanfordcorenlp` to download the library, and then we'll have to download the API from [here](http://stanfordnlp.github.io/CoreNLP/api.html). This API will help us implement all the text processing we're about to do. I downloaded and extracted it into my ICP-2 project folder, as well as the JAR specifically for the English language.
 
-I also had to install Java onto my machine, which did not come with it by default. I used the steps found [here](https://thishosting.rocks/install-java-ubuntu/) to do so. StanfordCoreNLP uses the API to do all of its communication. I navigated to the location where I unzipped everything, and booted up the local server with this command:
+I also had to install Java onto my machine, which did not come with it by default. I used the steps found [here](https://thishosting.rocks/install-java-ubuntu/) to do so. StanfordCoreNLP uses the API to do all of its communication. I navigated to the location where I unzipped everything, and booted up a local Java server with this command:
 
 `java -mx4g -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9000 -timeout  15000`
 
+The Python code serves as a wrapper to communicate with the Java server. The Python commands are similar to those used with NLTK:
+
+This is the output for the code above. StanfordCoreNLP performs all of the same commands as NLTK, including co-reference resolution.

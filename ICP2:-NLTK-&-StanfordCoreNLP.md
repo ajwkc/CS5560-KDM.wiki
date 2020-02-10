@@ -32,4 +32,4 @@ I also had to install Java onto my machine, which did not come with it by defaul
 
 The Python code serves as a wrapper to communicate with the Java server. The Python commands are similar to those used with NLTK:
 
-This is the output for the code above. StanfordCoreNLP performs all of the same commands as NLTK, including co-reference resolution.
+This is the output for the code above. StanfordCoreNLP performs all of the same commands as NLTK, in addition to co-reference resolution.

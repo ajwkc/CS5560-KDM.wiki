@@ -59,3 +59,13 @@ The Python code serves as a wrapper to communicate with the Java server. The Pyt
 This is the output for the code above. StanfordCoreNLP performs all of the same commands as NLTK, in addition to co-reference resolution.
 
 ![Analyze this](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP2/11.png)
+
+The last neat thing we'll do with text today is use sentiment analysis to determine whether a sentence is positive, negative or neutral in tone. While these labels are somewhat dubious, they are interesting to see in action. Sentiment analysis works by first assigning words and phrases with a positive or negative score, and then assessing a sentence's attitude based on its individual scores.
+
+Instead of hardcoding a string to be analyzed, I found the first few paragraphs of Henry David Thoreau's _Walden_ and saved them into a text file. Using Python we can open the file and parse through sentence by sentence.
+
+One final and frustrating detail: StanfordCoreNLP's native Python wrapper does not support sentiment analysis. I found another wrapper (the similarly named `pycorenlp`) and setup the sentiment analyzer. Much thanks to Usman Malik for his [helpful tutorial](https://stackabuse.com/python-for-nlp-getting-started-with-the-stanfordcorenlp-library/) on both setting up and printing the results.
+
+![Green beans](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP2/14.png)
+
+![Positively transcendental, man](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP2/16.png)

@@ -30,7 +30,7 @@ It is imperative to extract all important facts from text, including names, loca
 
 ![Albacore chunk lite](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP2/08.png)
 
-Pronouns are frequently used in English to reference a person, place or thing previously mentioned or yet to be mentioned. To a computer, it is not immediately obvious what a specific pronoun refers to. I found another NLP library for Python, `called spaCy`, and a co-referencing resolution system trained on a neural network called `neuralcoref`. These two libraries in conjunction can indicate what object a pronoun is "pointing" to.
+Pronouns are frequently used in English to reference a person, place or thing previously mentioned or yet to be mentioned. To a computer, it is not immediately obvious what a specific pronoun refers to. I found another NLP library for Python, called `spaCy`, and a co-referencing resolution system trained on a neural network called `neuralcoref`. These two libraries in conjunction can indicate what object a pronoun is "pointing" to.
 
 To set them up, I had to download `spacy==2.1.3`, which is an older version of the library, but the latest one compatible with `neuralcoref`. I also had to download the model for English with `spacy download en`.
 

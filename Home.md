@@ -8,4 +8,4 @@ Setting up GitHub for future projects
 Installing and using some Python libraries for performing basic NLP functions
 ### [ICP-3: Information Extraction](https://github.com/ajwkc/CS5560-KDM/wiki/ICP3:-Information-Extraction)
 Extracting triplets, synonyms, antonyms and other word relations
-### [ICP-4: Using Spark to Query Text](https://github.com/ajwkc/CS5560-KDM/wiki/ICP4:-Text-Analysis-with-Spark)
+### [ICP-4: Text Analysis with Spark](https://github.com/ajwkc/CS5560-KDM/wiki/ICP4:-Text-Analysis-with-Spark)

@@ -6,3 +6,5 @@ Hello, my name is Andrew, and welcome to my wiki for CS5560 - Knowledge Discover
 Setting up GitHub for future projects
 ### [ICP-2: NLTK & StanfordCoreNLP](https://github.com/ajwkc/CS5560-KDM/wiki/ICP2:-NLTK-&-StanfordCoreNLP)
 Installing and using some Python libraries for performing basic NLP functions
+### [ICP-1: Information Extraction](https://github.com/ajwkc/CS5560-KDM/wiki/ICP3:-Information-Extraction)
+Extracting triplets, synonyms, 

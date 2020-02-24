@@ -22,13 +22,13 @@ Next we will use Spark to make some queries on a dataset of phone customers. Our
 
 The first line enables our use of SQLContext, allowing us to make SQL-like queries on our data. The second line pipes our data into an RDD, or a _resilient distributed dataset_. RDDs are immutable in order to be quickly read and counted.
 
-![Schemin'](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP4/07.png)
-
 The command `printSchema()` displays the column attributes, inferred from the file's header.
 
-![Show me the data](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP4/08.png)
+![Schemin'](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP4/07.png)
 
 `show(n)` displays the first _n_ entries in the RDD.
+
+![Show me the data](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP4/08.png)
 
 Spark can perform _transformations_ and _actions_ on RDDs. A transformation takes RDDs as input and produces a new RDD based on desired criteria. An action simply produces some calculation or result.
 

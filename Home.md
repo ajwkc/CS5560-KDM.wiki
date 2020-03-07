@@ -6,7 +6,7 @@ Hello, my name is Andrew, and welcome to my wiki for CS5560 - Knowledge Discover
 Setting up GitHub for future projects
 ### [ICP 2: NLTK & StanfordCoreNLP](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-2:-NLTK-&-StanfordCoreNLP)
 Installing and using some Python libraries for performing basic NLP functions
-### [ICP 3: Information Extraction](https://github.com/ajwkc/CS5560-KDM/wiki/ICP3:-Information-Extraction)
+### [ICP 3: Information Extraction](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-3:-Information-Extraction)
 Extracting triplets, synonyms, antonyms and other word relations
-### [ICP 4: Text Analysis with Spark](https://github.com/ajwkc/CS5560-KDM/wiki/ICP4:-Text-Analysis-with-Spark)
+### [ICP 4: Text Analysis with Spark](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-4:-Text-Analysis-with-Spark)
 Gaining insights from text and CSV files with Spark

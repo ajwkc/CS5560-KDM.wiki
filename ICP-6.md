@@ -1,4 +1,4 @@
-I chose to use a Kaggle [dataset](https://www.kaggle.com/nolanbconaway/pitchfork-data) containing 18 years worth of Pitchfork music reviews. The dataset exists as a `.sqlite` file with multiple tables, so my first task was extracting the columns I needed and outputing a `.csv` to work with. I found the instructions for doing so [here](https://www.sqlitetutorial.net/sqlite-tutorial/sqlite-export-csv/).
+I chose to use a Kaggle [dataset](https://www.kaggle.com/nolanbconaway/pitchfork-data) containing 18 years of Pitchfork music reviews. The dataset exists as a `.sqlite` file with multiple tables, so my first task was extracting the columns I needed and outputing a `.csv` to work with. I found the instructions for doing so [here](https://www.sqlitetutorial.net/sqlite-tutorial/sqlite-export-csv/).
 
 (terminal photo sqlite)
 

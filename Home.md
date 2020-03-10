@@ -12,4 +12,5 @@ Extracting triplets, synonyms, antonyms and other word relations
 Gaining insights from text and CSV files with Spark
 ### [ICP 5: Term-Frequency & Inverse Document Frequency](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-5:-Term-Frequency-&-Inverse-Document-Frequency)
 blah
-
+### [ICP 6: Topic Generation with Latent Dirichlet Allocation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-6:-Topic-Generation-with-Latent-Dirichlet-Allocation)
+blah

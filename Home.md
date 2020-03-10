@@ -10,3 +10,4 @@ Installing and using some Python libraries for performing basic NLP functions
 Extracting triplets, synonyms, antonyms and other word relations
 ### [ICP 4: Text Analysis with Spark](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-4:-Text-Analysis-with-Spark)
 Gaining insights from text and CSV files with Spark
+### [ICP 5: Term-Frequency & Inverse Document Frequency](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-5:-Term-Frequency-&-Inverse-Document-Frequency)

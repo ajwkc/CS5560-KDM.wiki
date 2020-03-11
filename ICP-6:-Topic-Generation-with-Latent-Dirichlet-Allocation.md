@@ -1,3 +1,5 @@
+## Latent Dirichlet Allocation
+
 Latent Dirichlet Allocation (LDA) is a process used to generate a list of topics from a text corpus. To use LDA, the user must specify the number of topics they are initially looking for. LDA will infer what topic each word belongs to based on that word's appearance near other related words throughout the documents. The model relies on probability to determine whether a word belongs in one topic or another, and concocts a probability distribution relating the percentage of each topic reflected in each document. In this exercise, we'll use LDA to find topic trends among a large corpus of text.
 
 ![The leading voice in music journalism](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP6/20.png)

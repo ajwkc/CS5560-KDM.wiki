@@ -13,4 +13,12 @@ The start of the code simply initiates the Spark session and creates a dataframe
 Here is a screenshot of the output table. Truncating is disabled so that the full row sizes may be seen. Each row begins with 20, an indication of the number of possible features that appear in each line, followed by the TF-IDF scores for each feature.
 
 ## Task 2
-The second task is similar to the above task, but the words from each abstract is to be lemmatized first.
+The second task is similar to the above task, but instead of scoring individual words, we will instead score _phrases of words_ as they occur in the texts. This means we are taking an n-gram approach and assuming that the words' importance is somewhat determined by their neighboring words.
+
+![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP5/03.png)
+
+The only significant change from before is that now we're combining the words into groups of length _n_. I decided to use a bundle size of five words per gram and see how the results turned out. I also increased the number of extractable features to 40.
+
+![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP5/04.png)
+
+## Task 3

@@ -16,10 +16,8 @@ Measuring term and phrase importance using TF-IDF and word2Vec
 Generating topic lists from music reviews using Gensim and pyLDAvis
 ### [ICP 7: Ontology Creation]()
 TODO
-### [ICP 8: Ontology Comparison]()
-TODO
 ### [ICP 10: Sentiment Analysis]()
-TODO
+Analyzing the sentiment of movie reviews
 ### [ICP 11: Neural Networks]()
 TODO
 ### [ICP 12: Recurrent & Long-Short Term Memory Networks]()

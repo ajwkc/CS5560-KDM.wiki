@@ -39,7 +39,7 @@ Here I am again grouping the words into n-grams of size 3, and then passsing the
 
 ![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP5/08.png)
 
-These are the synonyms for the query "science". Looks pretty good to me! Lots of sciencey words we've got.
+These are the synonyms for the query "science". Looks pretty good to me! Lots of sciencey words we've got there, yup.
 
 # Conclusion
 Context is everything. When we're considering the meaning and importance of a word, we must look at several levels: first, at the word's immediate and nearest word neighbors, at the individual documents it appears in, and at its presence on a document scale within our corpus. TF-IDF and word vectorization allow users to obtain rich information about a topic's presence and weighted relevance.

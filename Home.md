@@ -14,3 +14,13 @@ Gaining insights from text and CSV files with Spark
 Measuring term and phrase importance using TF-IDF and word2Vec
 ### [ICP 6: Topic Generation with Latent Dirichlet Allocation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-6:-Topic-Generation-with-Latent-Dirichlet-Allocation)
 Generating topic lists from music reviews using Gensim and pyLDAvis
+### [ICP 7: Ontology Creation]()
+TODO
+### [ICP 8: Ontology Comparison]()
+TODO
+### [ICP 10: Sentiment Analysis]()
+TODO
+### [ICP 11: Neural Networks]()
+TODO
+### [ICP 12: Recurrent & Long-Short Term Memory Networks]()
+TODO

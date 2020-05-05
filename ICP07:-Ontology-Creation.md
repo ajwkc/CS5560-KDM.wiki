@@ -51,16 +51,16 @@ These are the data properties available to our objects.
 Finally, the individuals. Again, the dataset is limited to one actor (Tom Cruise), two directors (Tony Scott and Paul Brickman) and three films (Risky Business, Top Gun, and True Crime).
 
 The NLP triples are as follows:
-TomCruise starsIn RiskyBusiness
-TomCruise starsIn TopGun
-PaulBrickman directs RiskyBusiness
-TonyScott directs TopGun
-TonyScott directs TrueCrime
-TopGun stars TomCruise
-TopGun directedBy TonyScott
-RiskyBusiness stars TomCruise
-RiskyBusiness directedBy PaulBrickman
-TrueCrime directedBy TonyScott
+* (TomCruise starsIn RiskyBusiness)
+* (TomCruise starsIn TopGun)
+* (PaulBrickman directs RiskyBusiness)
+* (TonyScott directs TopGun)
+* (TonyScott directs TrueCrime)
+* (TopGun stars TomCruise)
+* (TopGun directedBy TonyScott)
+* (RiskyBusiness stars TomCruise)
+* (RiskyBusiness directedBy PaulBrickman)
+* (TrueCrime directedBy TonyScott)
 
 ![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP7/13.png)
 

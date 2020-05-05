@@ -11,6 +11,6 @@ Extracting triplets, synonyms, antonyms and other word relations
 ### [ICP 4: Text Analysis with Spark](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-4:-Text-Analysis-with-Spark)
 Gaining insights from text and CSV files with Spark
 ### [ICP 5: Term-Frequency & Inverse Document Frequency](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-5:-Term-Frequency-&-Inverse-Document-Frequency)
-blah
+Measuring term and phrase importance using TF-IDF and word2Vec
 ### [ICP 6: Topic Generation with Latent Dirichlet Allocation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP-6:-Topic-Generation-with-Latent-Dirichlet-Allocation)
-blah
+Generating topic lists from music reviews using Gensim and pyLDAvis

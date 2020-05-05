@@ -15,7 +15,7 @@ Measuring term and phrase importance using TF-IDF and word2Vec
 ### [ICP 6: Topic Generation with Latent Dirichlet Allocation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP06:-Topic-Generation-with-Latent-Dirichlet-Allocation)
 Generating topic lists from music reviews using Gensim and pyLDAvis
 ### [ICP 7: Ontology Creation]()
-TODO
+Creating ontologies with Stanford Protégé and WebVOWL
 ### [ICP 10: Sentiment Analysis]()
 Analyzing the sentiment of movie reviews
 ### [ICP 11: Neural Networks]()

@@ -14,7 +14,7 @@ Gaining insights from text and CSV files with Spark
 Measuring term and phrase importance using TF-IDF and word2Vec
 ### [ICP 6: Topic Generation with Latent Dirichlet Allocation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP06:-Topic-Generation-with-Latent-Dirichlet-Allocation)
 Generating topic lists from music reviews using Gensim and pyLDAvis
-### [ICP 7: Ontology Creation]()
+### [ICP 7: Ontology Creation](https://github.com/ajwkc/CS5560-KDM/wiki/ICP07:-Ontology-Creation)
 Creating ontologies with Stanford Protégé and WebVOWL
 ### [ICP 10: Sentiment Analysis](https://github.com/ajwkc/CS5560-KDM/wiki/ICP10:-Sentiment-Analysis)
 Analyzing the sentiment of movie reviews

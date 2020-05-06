@@ -18,7 +18,7 @@ Generating topic lists from music reviews using Gensim and pyLDAvis
 Creating ontologies with Stanford Protégé and WebVOWL
 ### [ICP 10: Sentiment Analysis](https://github.com/ajwkc/CS5560-KDM/wiki/ICP10:-Sentiment-Analysis)
 Analyzing the sentiment of movie reviews
-### [ICP 11: Neural Networks]()
-TODO
+### [ICP 11: Neural Networks](https://github.com/ajwkc/CS5560-KDM/wiki/ICP11:-Neural-Networks)
+Neural networks in TensorFlow
 ### [ICP 12: Recurrent & Long-Short Term Memory Networks]()
 TODO

@@ -16,7 +16,7 @@ Measuring term and phrase importance using TF-IDF and word2Vec
 Generating topic lists from music reviews using Gensim and pyLDAvis
 ### [ICP 7: Ontology Creation]()
 Creating ontologies with Stanford Protégé and WebVOWL
-### [ICP 10: Sentiment Analysis]()
+### [ICP 10: Sentiment Analysis](https://github.com/ajwkc/CS5560-KDM/wiki/ICP10:-Sentiment-Analysis)
 Analyzing the sentiment of movie reviews
 ### [ICP 11: Neural Networks]()
 TODO

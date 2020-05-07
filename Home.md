@@ -20,5 +20,5 @@ Creating ontologies with Stanford Protégé and WebVOWL
 Analyzing the sentiment of movie reviews
 ### [ICP 11: Neural Networks](https://github.com/ajwkc/CS5560-KDM/wiki/ICP11:-Neural-Networks)
 Neural networks in TensorFlow
-### [ICP 12: Recurrent & Long-Short Term Memory Networks]()
-TODO
+### [ICP 12: Recurrent & Long-Short Term Memory Networks](https://github.com/ajwkc/CS5560-KDM/wiki/ICP12:-Recurrent-&-Long-Short-Term-Memory-Networks)
+Compensating for uneven data ratios using oversampling & undersampling

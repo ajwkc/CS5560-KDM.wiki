@@ -22,6 +22,6 @@ Now it is time to construct the ontology for these abstracts. I've chosen the `a
 
 After defining the objects and properties, and linking them via their triplet relationships, the resulting ontological web looks like this:
 
-![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP08/08.png)
+![](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP08/06.png)
 
 This is an awesome visualization of the abstract. An ontology created from an entire paper would appear much denser. I think for the architecture to be as accurate as possible, a weighing system should consider the number of times a particular triplet appears, and give more frequent triplets more importance (similar to LDA).

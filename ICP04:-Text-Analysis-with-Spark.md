@@ -10,7 +10,7 @@ Going to File > Settings > Project > Project Structure, we can add the path to m
 
 ![Count 'em up](https://github.com/ajwkc/CS5560-KDM/blob/master/wiki/ICP4/04.png)
 
-The prototypical introduction to Spark is a word count application. I've created a small text file named `index.txt`. The following code separates the words by spaces, assigning a value of 1 for each word, and then consolidating the word counts.
+The prototypical introduction to Spark is a word count application. I've created a small text file named `input.txt`. The following code separates the words by spaces, assigning a value of 1 for each word, and then consolidating the word counts.
 
 Here are the results from the word count:
 
